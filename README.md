@@ -6,8 +6,8 @@ A console-based **Hangman** word-guessing game developed in **C** as the FOCP-I 
 
 | Name | Roll No. | GitHub Username |
 |------|----------|-----------------|
-| <Member 1 name> | <Roll No.> | <@username> |
-| <Member 2 name> | <Roll No.> | <@username> |
+| Divyansh Jain | 26CSU390 | carljhonsonk |
+| Divya Keshav Vashisht | 26CSU389| divyakeshav |
 
 ## Description
 
